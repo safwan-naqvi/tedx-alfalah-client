@@ -1,26 +1,88 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-lime: #d4f542;
+  --color-lime-dark: #b8d43a;
+  --background: #faf9f6;
+  --foreground: #101010;
+  --surface: rgba(255, 255, 255, 0.84);
+  --surface-border: rgba(17, 17, 17, 0.12);
+  --muted: #4d4d4d;
+  --accent: #e4002b;
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --eye-size: 100px;
+  --pupil-size: 35px;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+  --font-mono: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html.dark {
+  --color-lime: #a7c433;
+  --color-lime-dark: #8ea52d;
+  --background: #070707;
+  --foreground: #ececec;
+  --surface: rgba(13, 13, 13, 0.88);
+  --surface-border: rgba(255, 255, 255, 0.16);
+  --muted: #c5c5c5;
+  --accent: #ff1744;
 }
 
 body {
+  min-height: 100vh;
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+}
+
+html[dir="rtl"] body {
+  font-family: Tahoma, "Noto Naskh Arabic", "Geeza Pro", "Segoe UI", sans-serif;
+}
+
+.brand-title {
+  font-family: "Arial Black", Impact, Haettenschweiler, "Segoe UI", sans-serif;
+}
+
+.glass-card {
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  backdrop-filter: blur(14px);
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .animate-float {
+    animation: none !important;
+  }
+  
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
