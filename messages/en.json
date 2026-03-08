@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "title": "TEDxAlFalahYouth | Tomorrow, Now. Young Voices, Real Ideas",
+    "description": "Official pre-launch page for TEDxAlFalahYouth, a youth-driven TEDx experience in the UAE where bold ideas, real stories, and future-focused voices take the stage."
+  },
+  "controls": {
+    "dark": "Dark",
+    "light": "Light",
+    "system": "System",
+    "themeButton": "Theme",
+    "themeToggle": "Toggle theme",
+    "languageToggle": "Switch language",
+    "labels": {
+      "en": "EN",
+      "ar": "AR"
+    }
+  },
+  "brand": {
+    "subtitle": "Al Falah Youth"
+  },
+  "hero": {
+    "eyebrow": "Pre-Launch Experience",
+    "line1": "Tomorrow",
+    "line2": "Now!",
+    "line3": "",
+    "description": "Young voices in the UAE are already building, creating and questioning the future. TEDxAlFalahYouth is where those bold stories meet the stage.",
+    "ctaRegister": "Register Interest",
+    "ctaCountdown": "See Countdown"
+  },
+  "monster": {
+    "caption": "Young voices. Real ideas. The future starts earlier than we think."
+  },
+  "floatingNav": {
+    "community": "COMMUNITY",
+    "contact": "CONTACT",
+    "stories": "YOUTH STORIES",
+    "quick": "REGISTER",
+    "countdown": "COUNTDOWN"
+  },
+  "countdown": {
+    "eyebrow": "Stick Around the Block.",
+    "caption": "Big ideas are coming to the neighbourhood.",
+    "launchLabel": "Launch date",
+    "launchLoading": "Calculating...",
+    "targetDate": "2026-11-21T19:00:00+04:00",
+    "complete": "We're live.",
+    "units": {
+      "days": "Days",
+      "hours": "Hours",
+      "minutes": "Minutes",
+      "seconds": "Seconds"
+    }
+  },
+  "highlights": {
+    "title": "Why this launch matters",
+    "stage": {
+      "title": "A Real Stage",
+      "description": "Students and young creators get a platform built around their lived experiences and ideas."
+    },
+    "community": {
+      "title": "Local Community",
+      "description": "Families, educators and partners connect with youth-led conversations grounded in Al Falah."
+    },
+    "impact": {
+      "title": "Future Impact",
+      "description": "From one event to ongoing initiatives, this launch is designed to trigger long-term momentum."
+    }
+  },
+  "registration": {
+    "eyebrow": "Registration",
+    "title": "Join the First Wave",
+    "subtitle": "Register your interest and we will contact you with launch details, speaker calls and volunteering opportunities.",
+    "fields": {
+      "fullName": "Full name",
+      "email": "Email address",
+      "phone": "Phone (optional)",
+      "ageGroup": "Age group",
+      "city": "City / School / Organization",
+      "message": "Tell us about your interest (optional)"
+    },
+    "placeholders": {
+      "fullName": "e.g. Ahmed Rahman",
+      "email": "name@email.com",
+      "phone": "+971 ...",
+      "ageGroup": "Select age group",
+      "city": "e.g. Al Falah, Abu Dhabi",
+      "message": "Speaker, attendee, volunteer, partner..."
+    },
+    "ageGroups": {
+      "teen": "13-17 (Teen)",
+      "youngAdult": "18-22 (University)",
+      "earlyCareer": "23-30 (Early career)",
+      "professional": "31+ (Professional)"
+    },
+    "submit": "Submit registration",
+    "submitLoading": "Submitting...",
+    "disclaimer": "By submitting, you agree to be contacted regarding TEDxAlFalahYouth updates.",
+    "messages": {
+      "success": "Thanks. Your registration has been received."
+    },
+    "errors": {
+      "required": "Please fill in full name, email and age group.",
+      "email": "Please enter a valid email address.",
+      "server": "Unable to submit right now. Please try again."
+    }
+  },
+  "footer": {
+    "eventName": "TEDxAlFalahYouth",
+    "note": "An independently organized TEDx event"
+  }
+}

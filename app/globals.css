@@ -1,0 +1,120 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --color-lime: #d4f542;
+  --color-lime-dark: #b8d43a;
+  --background: #faf9f6;
+  --foreground: #101010;
+  --surface: rgba(255, 255, 255, 0.84);
+  --surface-border: rgba(17, 17, 17, 0.12);
+  --muted: #4d4d4d;
+  --muted-foreground: #737373;
+  --accent: #e4002b;
+  --accent-foreground: #ffffff;
+  --popover: #ffffff;
+  --popover-foreground: #101010;
+  --border: rgba(17, 17, 17, 0.12);
+  --input: rgba(17, 17, 17, 0.12);
+  --ring: #e4002b;
+  --radius: 0.5rem;
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --eye-size: 100px;
+  --pupil-size: 35px;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius: var(--radius);
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+  --font-mono: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+  
+  /* Custom breakpoints */
+  --breakpoint-xs: 475px;
+}
+
+/* Custom xs breakpoint variant */
+@custom-variant xs (@media (min-width: 475px));
+@custom-variant max-xs (@media (max-width: 474px));
+
+html.dark {
+  --color-lime: #a7c433;
+  --color-lime-dark: #8ea52d;
+  --background: #070707;
+  --foreground: #ececec;
+  --surface: rgba(13, 13, 13, 0.88);
+  --surface-border: rgba(255, 255, 255, 0.16);
+  --muted: #c5c5c5;
+  --muted-foreground: #a3a3a3;
+  --accent: #ff1744;
+  --accent-foreground: #ffffff;
+  --popover: #0a0a0a;
+  --popover-foreground: #ececec;
+  --border: rgba(255, 255, 255, 0.16);
+  --input: rgba(255, 255, 255, 0.16);
+  --ring: #ff1744;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+html[dir="rtl"] body {
+  font-family: Tahoma, "Noto Naskh Arabic", "Geeza Pro", "Segoe UI", sans-serif;
+}
+
+.brand-title {
+  font-family: "Arial Black", Impact, Haettenschweiler, "Segoe UI", sans-serif;
+}
+
+.glass-card {
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  backdrop-filter: blur(14px);
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .animate-float {
+    animation: none !important;
+  }
+  
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
